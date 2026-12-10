@@ -1,0 +1,11 @@
+VALIDACIÓN — Tamaño y duración de cascada: simulado vs. real
+Escenario simulado: pesimista (M=15 réplicas)
+Cascadas reales excluidas por centinela 2099-01-01: 2
+
+Tamaño (nodos/cascada) — real: mediana=2, p90=29, máx=500 (n=4998)
+Tamaño (nodos/cascada) — simulado: mediana=1, p90=4, máx=59 (n=12498)
+KS tamaño: estadístico=0.2695, p-valor=1.55e-229
+
+Duración (min) — real: mediana=56.4, p90=535.0, máx=57340.3
+Duración (min) — simulado: mediana=149.0, p90=334.7, máx=1653.2
+KS duración: estadístico=0.4190, p-valor=0.00e+00
